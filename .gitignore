@@ -1,0 +1,13 @@
+# Compiled Scala files
+*.class
+*.tasty
+
+# SBT files (if you decide to use SBT later)
+target/
+project/target/
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
